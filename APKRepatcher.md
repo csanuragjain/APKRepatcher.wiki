@@ -19,6 +19,7 @@
 <li>Basic features like find/replace/increase or decrease font are also provided.</li>
 <li>It also allows you to convert from Dex to Jar/Class/Smali/Java, Jar to Dex/Java, Class to Dex/Smali, Smali to Class/Java/Dex. Also allows to extract and sign any apk.</li>
 <li>Allows you to change the amount of memory utilized by APKRepatcher.</li>
+<li>Platform independent</li>
 <li>Patch Module using Advanced Section (explained on website)</li>
 <li>100% Free</li>
 </ol>
